@@ -1,3 +1,8 @@
+## Achievements of the past week
+- https://github.com/tjjordan/dyod22-memory-tracking/issues/15
+- https://github.com/tjjordan/dyod22-memory-tracking/issues/2
+- https://github.com/tjjordan/dyod22-memory-tracking/issues/3
+
 ## enums
 do we really want to use enums for operator_data_structure or are plain strings maybe better?
 
