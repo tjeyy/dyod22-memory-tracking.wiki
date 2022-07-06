@@ -7,3 +7,9 @@
   - prioritization based on operator runtimes in benchmark: hash join, aggregate hash, table scan, projection, sort
   - in hash join: bytell hash map problematic, can't give allocator directly. possible solution: use different hash map (based on hashmap benchmarks, use robin_map or sparse_map which are already used in hyrise -> need to evaluate performance impact of hash map switch through benchmarking)
     - this is interesting for the presentation
+
+
+## tasks
+- exchange hash map: tobias (includes benchmarking old map vs new map, starting from hyrise master branch)
+- use tracking in hash join: Jan, Tobias
+- testing: Tom
