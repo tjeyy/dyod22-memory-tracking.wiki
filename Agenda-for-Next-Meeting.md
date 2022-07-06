@@ -3,6 +3,7 @@
 - `tracking_vector`: https://github.com/tjjordan/dyod22-memory-tracking/issues/15
 - separate operator_type and operator_data_structure fields (use existing `OperatorType` enum): https://github.com/tjjordan/dyod22-memory-tracking/issues/2
 - memory manager thread safety (use `concurrent_vector` and vend new `TrackingMemoryResource`s for all callers): https://github.com/tjjordan/dyod22-memory-tracking/issues/3
+- make use of timestamps consistent with `MetaLogTable`: https://github.com/tjjordan/dyod22-memory-tracking/issues/23
 
 ## follow-ups from last week:
 - data structure enums: do we really want to use enums for operator_data_structure or are plain strings maybe better? (more flexibility, less overhead, but at the cost of compile-time consistency checks)
