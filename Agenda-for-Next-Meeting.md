@@ -3,6 +3,7 @@
 - `tracking_vector`: https://github.com/tjjordan/dyod22-memory-tracking/issues/15
 - separate operator_type and operator_data_structure fields (use existing `OperatorType` enum): https://github.com/tjjordan/dyod22-memory-tracking/issues/2
 - memory manager thread safety (use `concurrent_vector` and vend new `TrackingMemoryResource`s for all callers): https://github.com/tjjordan/dyod22-memory-tracking/issues/3
+- rename MetaMemoryTable -> MetaTemporaryMemoryUsageTable: https://github.com/tjjordan/dyod22-memory-tracking/issues/17
 - make use of timestamps consistent with `MetaLogTable`: https://github.com/tjjordan/dyod22-memory-tracking/issues/23
 
 ## follow-ups from last week:
