@@ -1,3 +1,20 @@
+# Agenda 13.7.22
+
+## Achievements of the past week
+- new hash map: https://github.com/tjjordan/dyod22-memory-tracking/issues/24
+- new hash map performance benchmarking: https://github.com/tjjordan/dyod22-memory-tracking/issues/25
+- testing: https://github.com/tjjordan/dyod22-memory-tracking/issues/5
+- main thing: use tracking in hash join: https://github.com/tjjordan/dyod22-memory-tracking/issues/4
+
+## Questions
+- Track scheduling / job queue size?
+- naming of data structures for tracked memory resources? (show our suggestions, ask for feedback)
+- Where to run the benchmarks?
+
+## Next steps (tentative)
+- self-review
+- flag to activate/deactivate: https://github.com/tjjordan/dyod22-memory-tracking/issues/20
+
 # Agenda 6.7.22
 ## Achievements of the past week
 - `tracking_vector`: https://github.com/tjjordan/dyod22-memory-tracking/issues/15
