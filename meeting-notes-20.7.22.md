@@ -16,4 +16,6 @@
   - show percentages of temp memory usage attributed to the different data structures
   - show benchmark, how much performance impact does the tracking have (hyrise master vs fork master w/o mem trackign AND hyrise master vs fork master w/ memory tracking)
 
+- we can send presentation draft to marcel to get feedback (soft deadline monday noon)
+
 - alternative solution to polymorphic allocators: pegasus -> tracking allocations in a scope. BUT: we want to track usage on a data structure basis, not on a "code scope" basis
